@@ -131,7 +131,7 @@
           </p>
           <p>
               Email:
-              <a href="petersonnoah0@gmail.com">
+              <a href="mailto:petersonnoah0@gmail.com">
                   petersonnoah0@gmail.com
               </a>
           </p>
